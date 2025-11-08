@@ -1,0 +1,91 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #ffb6c1, #ff3366);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  margin-top: 60px;
+}
+
+h1 {
+  text-shadow: 2px 2px 5px #b30047;
+}
+
+button {
+  background-color: #ff4d88;
+  border: none;
+  color: white;
+  padding: 12px 24px;
+  margin: 10px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #ff1a66;
+  transform: scale(1.1);
+}
+
+.pop {
+  animation: pop 0.6s ease-in-out infinite alternate;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.1);
+  }
+}
+
+.kiss-gif {
+  width: 220px;
+  margin-top: 20px;
+  border-radius: 20px;
+  animation: pulse 3s ease-in-out infinite;
+  box-shadow: 0 0 20px #ff80bf;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.love-words {
+  margin-top: 20px;
+  font-size: 20px;
+  line-height: 1.8;
+  color: #fff0f5;
+}
+
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 2s forwards;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+.confetti {
+  position: fixed;
+  top: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  animation: fall linear;
+}
+
+@keyframes fall {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(100vh); }
+}
